@@ -1,20 +1,89 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 6B Tech — Agency Website
 
-# Run and deploy your AI Studio app
+A modern, interactive landing website for **6B Tech** (*Innovative Tech Solutions for a Digital World*), built with React, TypeScript, Tailwind CSS, and GSAP ScrollTrigger.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1XtGcI9JZ3H7OADBN1tJRKIT5v4VTig5f
+## Tech Stack
 
-## Run Locally
+- **Framework:** React 19 + TypeScript
+- **Build Tool:** Vite 6
+- **Styling:** Tailwind CSS + `Plus Jakarta Sans`
+- **Motion & Graphics:** GSAP (`ScrollTrigger`) + HTML5 Canvas Particle Flow Field
+- **Contact Form:** Formspree
 
-**Prerequisites:**  Node.js
+---
 
+## Key Features & Sections
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Floating Pill Navigation (`Header.tsx`):** Centered glassmorphic navigation bar with responsive mobile menu and direct call action (`01909-206643`).
+- **Interactive Multi-Slide Hero (`Hero.tsx`):** Auto-cycling slides with masked GSAP `expo.out` headline reveals, seamless full-scene crossfades, mouse-reactive depth parallax, and an HTML5 Canvas `#04A6E7` flowing particle field.
+- **Pinned Capability Showcase (`Services.tsx`):** Desktop-pinned left overview (`ScrollTrigger`) paired with an interactive 8-service capability list covering Web & Mobile Development, Networking, Hosting, Video Editing, SEO, SMM, and Presentation Design.
+- **Editorial About (`About.tsx`):** Asymmetric manifesto layout featuring GSAP scroll-scrubbed word-by-word opacity illumination and clip-path image reveal.
+- **Stacking Recent Work (`Portfolio.tsx`):** Sticky project screens that layer on scroll while receding previous cards scale and dim, paired with scroll-scrubbed text reveals.
+- **Horizontal Client Marquee (`Testimonials.tsx`):** Continuous GSAP horizontal scrolling testimonial track that pauses on hover.
+- **Contact & Footer (`Contact.tsx`, `Footer.tsx`, `FloatingCallButton.tsx`):** Staggered scroll-animated contact form integrated with Formspree, direct email (`contact@6btech.com`), social links, and a mobile floating call button.
+
+---
+
+## Project Structure
+
+```text
+├── index.html                 # Document root, Tailwind CDN, and font configuration
+├── package.json               # Dependencies and npm scripts
+├── vite.config.ts             # Vite + React plugin configuration
+├── tsconfig.json              # TypeScript compiler options
+└── src/
+    ├── App.tsx                # Main layout and global GSAP ScrollTrigger setup
+    ├── index.tsx              # React DOM entry point
+    └── components/
+        ├── Header.tsx         # Floating pill navbar & mobile menu
+        ├── Hero.tsx           # Multi-slide hero, GSAP reveals & particle canvas
+        ├── Services.tsx       # Pinned header & interactive services list
+        ├── About.tsx          # Word-by-word scroll illumination & split layout
+        ├── Portfolio.tsx      # Sticky stacking project showcase
+        ├── Testimonials.tsx   # Horizontal scrolling client reviews
+        ├── Contact.tsx        # Staggered contact form (Formspree)
+        ├── Footer.tsx         # Copyright & social links
+        ├── FloatingCallButton.tsx # Mobile call CTA
+        └── icons.tsx          # Inline SVG icon components
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- **Node.js** (v18+ recommended) and **npm**
+
+### Installation
+
+```bash
+npm install
+```
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+---
+
+## Contact
+
+- **Email:** [contact@6btech.com](mailto:contact@6btech.com)
+- **Phone:** `01909-206643`
