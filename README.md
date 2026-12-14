@@ -1,6 +1,14 @@
-# 6B Tech — Agency Website
+# 6B Tech - Agency Website
 
 A modern, interactive landing website for **6B Tech** (*Innovative Tech Solutions for a Digital World*), built with React, TypeScript, Tailwind CSS, and GSAP ScrollTrigger.
+
+---
+
+## Screenshots
+
+![Hero section](docs/screenshots/hero.png)
+
+![About section](docs/screenshots/about.png)
 
 ---
 
@@ -29,24 +37,24 @@ A modern, interactive landing website for **6B Tech** (*Innovative Tech Solution
 ## Project Structure
 
 ```text
-├── index.html                 # Document root, Tailwind CDN, and font configuration
-├── package.json               # Dependencies and npm scripts
-├── vite.config.ts             # Vite + React plugin configuration
-├── tsconfig.json              # TypeScript compiler options
-└── src/
-    ├── App.tsx                # Main layout and global GSAP ScrollTrigger setup
-    ├── index.tsx              # React DOM entry point
-    └── components/
-        ├── Header.tsx         # Floating pill navbar & mobile menu
-        ├── Hero.tsx           # Multi-slide hero, GSAP reveals & particle canvas
-        ├── Services.tsx       # Pinned header & interactive services list
-        ├── About.tsx          # Word-by-word scroll illumination & split layout
-        ├── Portfolio.tsx      # Sticky stacking project showcase
-        ├── Testimonials.tsx   # Horizontal scrolling client reviews
-        ├── Contact.tsx        # Staggered contact form (Formspree)
-        ├── Footer.tsx         # Copyright & social links
-        ├── FloatingCallButton.tsx # Mobile call CTA
-        └── icons.tsx          # Inline SVG icon components
+â”œâ”€â”€ index.html                 # Document root, Tailwind CDN, and font configuration
+â”œâ”€â”€ package.json               # Dependencies and npm scripts
+â”œâ”€â”€ vite.config.ts             # Vite + React plugin configuration
+â”œâ”€â”€ tsconfig.json              # TypeScript compiler options
+â””â”€â”€ src/
+    â”œâ”€â”€ App.tsx                # Main layout and global GSAP ScrollTrigger setup
+    â”œâ”€â”€ index.tsx              # React DOM entry point
+    â””â”€â”€ components/
+        â”œâ”€â”€ Header.tsx         # Floating pill navbar & mobile menu
+        â”œâ”€â”€ Hero.tsx           # Multi-slide hero, GSAP reveals & particle canvas
+        â”œâ”€â”€ Services.tsx       # Pinned header & interactive services list
+        â”œâ”€â”€ About.tsx          # Word-by-word scroll illumination & split layout
+        â”œâ”€â”€ Portfolio.tsx      # Sticky stacking project showcase
+        â”œâ”€â”€ Testimonials.tsx   # Horizontal scrolling client reviews
+        â”œâ”€â”€ Contact.tsx        # Staggered contact form (Formspree)
+        â”œâ”€â”€ Footer.tsx         # Copyright & social links
+        â”œâ”€â”€ FloatingCallButton.tsx # Mobile call CTA
+        â””â”€â”€ icons.tsx          # Inline SVG icon components
 ```
 
 ---
@@ -87,3 +95,71 @@ npm run preview
 
 - **Email:** [contact@6btech.com](mailto:contact@6btech.com)
 - **Phone:** `01909-206643`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
